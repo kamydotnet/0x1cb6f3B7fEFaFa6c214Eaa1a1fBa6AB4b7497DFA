@@ -1,0 +1,6 @@
+{
+    "name": "USDT.Z",
+    "type": "BEP20",
+    "symbol": "USDT.Z",
+    "decimals": 18,
+}
